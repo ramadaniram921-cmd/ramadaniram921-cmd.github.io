@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANZ | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d1117;
+            color: white;
+        }
+
+        header {
+            background: #161b22;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            color: #a78bfa;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 20px 0;
+        }
+
+        .hero span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aaa;
+            line-height: 1.8;
+        }
+
+        .btn {
+            background: #8b5cf6;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 25px;
+        }
+
+        section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #a78bfa;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            color: #bbb;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            padding: 25px;
+            border-radius: 12px;
+            min-width: 140px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #161b22;
+            color: #aaa;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SANZ.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p>WELCOME TO MY PERSONAL WEBSITE</p>
+        <h1>I'm <span>SANZ</span></h1>
+        <p>Student | Web Developer Enthusiast</p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            Halo! Saya SANZ. Saya sedang belajar
+            pemrograman dan pengembangan website.
+            Ini adalah website portfolio pribadi
+            untuk menampilkan perjalanan belajar saya.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="cards">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Python</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Calculator</h3>
+                <p>Simple Calculator</p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio</h3>
+                <p>My Personal Website</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Copyright 2026 - SANZ</p>
+    </footer>
+
+</body>
+</html>
