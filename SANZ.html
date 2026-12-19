@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANZ | Jurnal Aktivitas PKL</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d1117;
+            color: white;
+        }
+
+        header {
+            background: #161b22;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .logo {
+            color: #a78bfa;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin: 20px 0;
+        }
+
+        .hero span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aaa;
+            line-height: 1.8;
+        }
+
+        .btn {
+            background: #8b5cf6;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 25px;
+        }
+
+        .btn:hover {
+            background: #7c3aed;
+        }
+
+        section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #a78bfa;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            color: #bbb;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            padding: 25px;
+            border-radius: 12px;
+            min-width: 180px;
+        }
+
+        /* Styling khusus untuk Logbook Aktivitas */
+        .log-list {
+            max-width: 750px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+        }
+
+        .log-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-left: 4px solid #a78bfa;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .log-date {
+            color: #a78bfa;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .log-card h3 {
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .log-card p {
+            color: #bbb;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .badge {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 4px 10px;
+            font-size: 12px;
+            border-radius: 20px;
+            background: rgba(167, 139, 250, 0.15);
+            color: #a78bfa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #161b22;
+            color: #aaa;
+            border-top: 1px solid #30363d;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">PKL.SANZ</div>
+
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#profil">Profil PKL</a>
+            <a href="#divisi">Divisi & Tools</a>
+            <a href="#aktivitas">Logbook</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p>LAPORAN & JURNAL PRAKTIK KERJA LAPANGAN</p>
+        <h1>Aktivitas PKL <span>SANZ</span></h1>
+        <p>Periode: [Bulan Mulai] – [Bulan Selesai] 2026 | [Nama Perusahaan / Instansi]</p>
+        <a href="#aktivitas" class="btn">Lihat Logbook Harian</a>
+    </section>
+
+    <section class="about" id="profil">
+        <h2>Profil PKL</h2>
+        <p>
+            Halo! Saya SANZ, siswa yang sedang melaksanakan Praktik Kerja Lapangan (PKL)
+            di <strong>[Nama Perusahaan]</strong> pada bagian <strong>[Nama Divisi, misal: IT Support / Web Dev]</strong>.
+            Website ini berfungsi sebagai catatan aktivitas harian dan dokumentasi
+            kegiatan selama masa PKL berlangsung.
+        </p>
+    </section>
+
+    <section id="divisi">
+        <h2>Skill & Tools yang Digunakan</h2>
+        <div class="cards">
+            <div class="card">HTML & CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Microsoft Office</div>
+            <div class="card">Troubleshooting</div>
+        </div>
+    </section>
+
+    <section id="aktivitas">
+        <h2>Logbook Aktivitas</h2>
+        <div class="log-list">
+            <div class="log-card">
+                <div class="log-date">Hari 1 • 19 Desember 2026</div>
+                <h3>Pengenalan Lingkungan & Orientasi</h3>
+                <p>
+                    Berkenalan dengan pembimbing lapangan dan tim divisi, serta memahami
+                    alur kerja dan tata tertib yang berlaku di tempat PKL.
+                </p>
+                <span class="badge">Selesai</span>
+            </div>
+
+            <div class="log-card">
+                <div class="log-date">Hari 2 • 20 Desember 2026</div>
+                <h3>Setup Perangkat & Pengerjaan Tugas Awal</h3>
+                <p>
+                    Menyiapkan perangkat kerja, instalasi software pendukung, dan mulai
+                    mengerjakan tugas pertama sesuai arahan pembimbing.
+                </p>
+                <span class="badge">Selesai</span>
+            </div>
+
+            <div class="log-card">
+                <div class="log-date">Hari 3 • 21 Desember 2026</div>
+                <h3>Pengembangan & Evaluasi</h3>
+                <p>
+                    Melanjutkan pengerjaan proyek/tugas harian dan melakukan pengecekan
+                    hasil bersama pembimbing lapangan.
+                </p>
+                <span class="badge">Dalam Proses</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Copyright 2026 - Jurnal PKL SANZ</p>
+    </footer>
+
+</body>
+</html>
